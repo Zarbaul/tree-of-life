@@ -1,0 +1,10 @@
+{
+  "format": "tree-of-life-content-pack",
+  "formatVersion": 1,
+  "packId": "human_evolution",
+  "title": "Human Evolution: A Simplified Branching Pathway",
+  "author": "Tree of Life Program",
+  "createdWith": "Tree of Life Program",
+  "minimumAppVersion": "0.1.0",
+  "description": "A small proof-of-concept content pack showing a simplified branching pathway through key hominin taxa."
+}

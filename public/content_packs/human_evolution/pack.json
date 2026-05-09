@@ -1,0 +1,360 @@
+{
+  "packId": "human_evolution",
+  "title": "Human Evolution IMAGE TEST",
+  "subtitle": "A simplified branching pathway",
+  "description": "This prototype pack demonstrates how a Tree of Life content pack can represent taxa, time ranges, relationships, uncertainty, and educational summaries.",
+  "timeline": {
+    "start": 7500000,
+    "end": 0,
+    "label": "Years before present",
+    "majorTickInterval": 1000000
+  },
+  "nodes": [
+    {
+      "id": "sahelanthropus_tchadensis",
+      "name": "Sahelanthropus tchadensis",
+      "scientificName": "Sahelanthropus tchadensis",
+      "rank": "species",
+      "startDate": 7200000,
+      "endDate": 6800000,
+      "row": 0,
+      "summary": "One of the earliest proposed hominins, known from fossils discovered in Chad.",
+      "keyTraits": [
+        "Very early possible hominin",
+        "Small brain size",
+        "Debated relationship to later hominins"
+      ],
+      "locations": [
+        {
+          "name": "Toros-Menalla",
+          "country": "Chad",
+          "notes": "Discovery region for important Sahelanthropus fossils."
+        }
+      ],
+      "uncertaintyNote": "Its exact position in the human lineage remains debated."
+    },
+    {
+      "id": "ardipithecus_ramidus",
+      "name": "Ardipithecus ramidus",
+      "scientificName": "Ardipithecus ramidus",
+      "rank": "species",
+      "startDate": 4400000,
+      "endDate": 4300000,
+      "row": 0,
+      "summary": "An early hominin from Ethiopia showing a mixture of tree-climbing adaptations and possible bipedal traits.",
+      "keyTraits": [
+        "Possible early bipedal adaptations",
+        "Retained climbing features",
+        "Known from the famous Ardi specimen"
+      ],
+      "locations": [
+        {
+          "name": "Middle Awash",
+          "country": "Ethiopia"
+        }
+      ],
+      "uncertaintyNote": "Useful as a representative early hominin, but not necessarily a direct ancestor of Homo sapiens."
+    },
+    {
+      "id": "australopithecus_afarensis",
+      "name": "Australopithecus afarensis",
+      "scientificName": "Australopithecus afarensis",
+      "rank": "species",
+      "startDate": 3900000,
+      "endDate": 2900000,
+      "row": 0,
+      "summary": "A well-known australopithecine species from East Africa, including the famous fossil Lucy.",
+      "keyTraits": [
+        "Habitual bipedalism",
+        "Small brain compared with later Homo",
+        "Combination of ape-like and human-like anatomy"
+      ],
+      "locations": [
+        {
+          "name": "Hadar",
+          "country": "Ethiopia"
+        },
+        {
+          "name": "Laetoli",
+          "country": "Tanzania",
+          "notes": "Associated with famous fossil footprints."
+        }
+      ]
+    },
+    {
+      "id": "paranthropus_boisei",
+      "name": "Paranthropus boisei",
+      "scientificName": "Paranthropus boisei",
+      "rank": "species",
+      "startDate": 2300000,
+      "endDate": 1200000,
+      "row": -1,
+      "summary": "A robust australopithecine side branch known for powerful chewing adaptations.",
+      "keyTraits": [
+        "Large jaws and cheek teeth",
+        "Robust skull features",
+        "Likely side branch rather than direct human ancestor"
+      ],
+      "locations": [
+        {
+          "name": "Olduvai Gorge",
+          "country": "Tanzania"
+        }
+      ]
+    },
+    {
+      "id": "homo_habilis",
+      "name": "Homo habilis",
+      "scientificName": "Homo habilis",
+      "rank": "species",
+      "startDate": 2400000,
+      "endDate": 1400000,
+      "row": 0,
+      "summary": "An early member of the genus Homo, often associated with stone tool use.",
+      "keyTraits": [
+        "Larger brain than australopithecines",
+        "Associated with early stone tools",
+        "Transitional early Homo features"
+      ],
+      "locations": [
+        {
+          "name": "Olduvai Gorge",
+          "country": "Tanzania"
+        }
+      ],
+      "uncertaintyNote": "The boundaries and classification of early Homo species remain complex."
+    },
+    {
+      "id": "homo_erectus",
+      "name": "Homo erectus",
+      "scientificName": "Homo erectus",
+      "rank": "species",
+      "startDate": 1900000,
+      "endDate": 110000,
+      "row": 0,
+      "summary": "A long-lived and geographically widespread human species with a more modern body plan.",
+      "keyTraits": [
+        "Larger brain than earlier Homo",
+        "Modern-like body proportions",
+        "Expanded beyond Africa",
+        "Long duration in the fossil record"
+      ],
+      "locations": [
+        {
+          "name": "Java",
+          "country": "Indonesia"
+        },
+        {
+          "name": "Zhoukoudian",
+          "country": "China"
+        }
+      ]
+    },
+    {
+      "id": "homo_floresiensis",
+      "name": "Homo floresiensis",
+      "scientificName": "Homo floresiensis",
+      "rank": "species",
+      "startDate": 100000,
+      "endDate": 50000,
+      "row": -1,
+      "summary": "A small-bodied human species from Flores, Indonesia, often nicknamed the hobbit.",
+      "keyTraits": [
+        "Small body size",
+        "Small brain size",
+        "Island population",
+        "Distinctive late-surviving side branch"
+      ],
+      "locations": [
+        {
+          "name": "Liang Bua Cave",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "homo_heidelbergensis",
+      "name": "Homo heidelbergensis",
+      "scientificName": "Homo heidelbergensis",
+      "rank": "species",
+      "startDate": 700000,
+      "endDate": 200000,
+      "row": 0,
+      "summary": "A Middle Pleistocene human form often discussed in relation to later Neanderthals and Homo sapiens.",
+      "keyTraits": [
+        "Large brain",
+        "Robust anatomy",
+        "Important Middle Pleistocene human grouping"
+      ],
+      "uncertaintyNote": "The taxonomy of Middle Pleistocene humans is debated, so this node should be treated cautiously."
+    },
+    {
+      "id": "homo_neanderthalensis",
+      "name": "Homo neanderthalensis",
+      "scientificName": "Homo neanderthalensis",
+      "commonName": "Neanderthals",
+      "rank": "species",
+      "startDate": 400000,
+      "endDate": 40000,
+      "row": -1,
+      "summary": "A close human relative adapted to Ice Age Eurasia, with evidence of culture, tools, and interbreeding with Homo sapiens.",
+      "keyTraits": [
+        "Large brain",
+        "Robust body",
+        "Cold-adapted anatomy",
+        "Interbred with Homo sapiens"
+      ],
+      "locations": [
+        {
+          "name": "Neander Valley",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "denisovans",
+      "name": "Denisovans",
+      "commonName": "Denisovans",
+      "rank": "population/group",
+      "startDate": 300000,
+      "endDate": 30000,
+      "row": 1,
+      "summary": "An archaic human group known mainly from genetic evidence and a small number of fossils.",
+      "keyTraits": [
+        "Known largely from DNA",
+        "Related to Neanderthals",
+        "Contributed ancestry to some modern human populations"
+      ],
+      "locations": [
+        {
+          "name": "Denisova Cave",
+          "country": "Russia"
+        }
+      ],
+      "uncertaintyNote": "Dates and full anatomical details are uncertain because the fossil record is limited."
+    },
+  {
+    "id": "homo_sapiens",
+    "name": "Homo sapiens",
+    "scientificName": "Homo sapiens",
+    "commonName": "Modern humans",
+    "rank": "species",
+    "startDate": 300000,
+    "endDate": 0,
+    "row": 0,
+    "summary": "The only surviving human species, originating in Africa and later spreading globally.",
+    "keyTraits": [
+      "High behavioural flexibility",
+      "Symbolic culture",
+      "Complex language",
+      "Global distribution"
+    ],
+    "referenceIds": [
+      "smithsonian-human-origins-homo-sapiens",
+      "nhm-human-evolution"
+    ],
+    "images": {
+      "reconstruction": "assets/images/reconstructions/homo_sapiens.jpg"
+    }
+  }
+  ],
+  "relationships": [
+    {
+      "id": "rel_sahelanthropus_to_ardipithecus",
+      "from": "sahelanthropus_tchadensis",
+      "to": "ardipithecus_ramidus",
+      "type": "representative_pathway",
+      "certainty": "uncertain",
+      "notes": "Shown as part of a simplified educational pathway, not as a confirmed direct ancestor-descendant link."
+    },
+    {
+      "id": "rel_ardipithecus_to_afarensis",
+      "from": "ardipithecus_ramidus",
+      "to": "australopithecus_afarensis",
+      "type": "representative_pathway",
+      "certainty": "possible"
+    },
+    {
+      "id": "rel_afarensis_to_habilis",
+      "from": "australopithecus_afarensis",
+      "to": "homo_habilis",
+      "type": "representative_pathway",
+      "certainty": "possible"
+    },
+    {
+      "id": "rel_afarensis_to_paranthropus",
+      "from": "australopithecus_afarensis",
+      "to": "paranthropus_boisei",
+      "type": "side_branch",
+      "certainty": "representative"
+    },
+    {
+      "id": "rel_habilis_to_erectus",
+      "from": "homo_habilis",
+      "to": "homo_erectus",
+      "type": "representative_pathway",
+      "certainty": "likely"
+    },
+    {
+      "id": "rel_erectus_to_floresiensis",
+      "from": "homo_erectus",
+      "to": "homo_floresiensis",
+      "type": "side_branch",
+      "certainty": "possible"
+    },
+    {
+      "id": "rel_erectus_to_heidelbergensis",
+      "from": "homo_erectus",
+      "to": "homo_heidelbergensis",
+      "type": "representative_pathway",
+      "certainty": "possible"
+    },
+    {
+      "id": "rel_heidelbergensis_to_neanderthal",
+      "from": "homo_heidelbergensis",
+      "to": "homo_neanderthalensis",
+      "type": "representative_pathway",
+      "certainty": "possible"
+    },
+    {
+      "id": "rel_heidelbergensis_to_denisovans",
+      "from": "homo_heidelbergensis",
+      "to": "denisovans",
+      "type": "representative_pathway",
+      "certainty": "possible"
+    },
+    {
+      "id": "rel_heidelbergensis_to_sapiens",
+      "from": "homo_heidelbergensis",
+      "to": "homo_sapiens",
+      "type": "representative_pathway",
+      "certainty": "possible"
+    }
+  ],
+  "references": [
+  {
+    "id": "smithsonian-human-origins-homo-sapiens",
+    "title": "Homo sapiens",
+    "url": "https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens",
+    "citation": "Smithsonian National Museum of Natural History, Human Origins Program.",
+    "notes": "General species overview and fossil evidence."
+  },
+  {
+    "id": "nhm-human-evolution",
+    "title": "Human evolution",
+    "url": "https://www.nhm.ac.uk/discover/human-evolution.html",
+    "citation": "Natural History Museum.",
+    "notes": "Introductory overview of human evolution."
+  }
+  ],
+  "licences": [
+  {
+    "assetPath": "assets/images/reconstructions/homo_sapiens.jpg",
+    "title": "Homo sapiens reconstruction placeholder",
+    "creator": "Professor Dave Explains",
+    "licence": "Placeholder test image only",
+    "sourceUrl": "https://www.youtube.com/@ProfessorDaveExplains",
+    "notes": "Used locally as a temporary test asset. Replace with properly licensed imagery before public release."
+  }
+  ]
+}
