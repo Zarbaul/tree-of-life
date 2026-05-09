@@ -134,3 +134,26 @@ dist
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
+
+# Tauri / Rust build output
+src-tauri/target/
+target/
+
+# Tauri generated mobile/platform files
+src-tauri/gen/
+
+# Vite local cache
+.vite/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Temporary exported Tree of Life packs
+*.tol
+exports/
+test-packs/
